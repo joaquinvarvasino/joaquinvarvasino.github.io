@@ -154,7 +154,8 @@ body::before {
 
 h1,
 h2,
-h3 {
+h3,
+h4 {
   margin: 0;
   font-family: "Newsreader", serif;
   font-weight: 700;
@@ -170,7 +171,8 @@ h2 {
   font-size: clamp(2rem, 4vw, 3rem);
 }
 
-h3 {
+h3,
+h4 {
   font-size: clamp(1.5rem, 2.2vw, 2rem);
 }
 
@@ -187,7 +189,8 @@ h3 {
   margin: 1.4rem 0 0;
 }
 
-.project-card > p:not([class]) {
+.project-card > p:not([class]),
+#research .paper-card > p:not([class]) {
   text-align: justify;
   hyphens: auto;
 }
@@ -340,8 +343,13 @@ h3 {
   margin-bottom: 1.4rem;
 }
 
-.section-heading-secondary {
+.research-category + .research-category {
   margin-top: 2.4rem;
+}
+
+.research-category-title {
+  margin-bottom: 1.4rem;
+  font-size: clamp(1.65rem, 3vw, 2.2rem);
 }
 
 .paper-card,
